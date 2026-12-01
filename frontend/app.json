@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "StockUp",
+    "slug": "stockup-inventory",
+    "scheme": "stockup",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "plugins": ["expo-router"],
+    "android": {"package": "com.stockup.inventory"},
+    "ios": {"bundleIdentifier": "com.stockup.inventory"}
+  }
+}
